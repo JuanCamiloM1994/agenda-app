@@ -1,0 +1,8 @@
+
+Prompt for Gemini to evaluate the App that you want
+I’m a [your role, e.g. social media manager]. I often find myself [task from the worksheet, e.g. drafting posts and creative visuals around holidays]. I want to build an app that makes this easier. It must be simple, standalone, and not dependent on external databases or systems. Suggest 3-5 ideas. Format each using this template: "My app takes {{inputs}} and does {{process}} to create {{output}} that helps me {{goal}}."
+
+
+prompt for the app 
+i want an app that help me craft a meeting agenda from any doc that i upload. this could be a docx file or a markdown file, and then present that agenda to me with summaries of each topic, action items, stakeholders, and how to time each section when i specify total meeting time and estimated duration for each specific item.
+

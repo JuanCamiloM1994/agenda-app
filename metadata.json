@@ -1,0 +1,8 @@
+{
+  "name": "Agenda-App",
+  "description": "Craft structured, time-boxed meeting agendas with topic summaries, action items, stakeholders, and section pacing from uploaded DOCX or Markdown documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
